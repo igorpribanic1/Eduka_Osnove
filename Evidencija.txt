@@ -1,0 +1,4 @@
+A-a,a,1,1
+M-b,b,2,2
+A-ZG4592EL,Fiat,2014,5
+M-ZG3069FD,Suzuki,2023,650
